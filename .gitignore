@@ -1,0 +1,8 @@
+.cache/
+local/
+*.dll
+*.zip
+*.rar
+*.7z
+*.log
+sky_stock_manifest.txt
